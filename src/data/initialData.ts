@@ -305,9 +305,9 @@ export const INITIAL_PACKAGES: HealthPackage[] = [
 export const DEFAULT_CENTER_SETTINGS: CenterSettings = {
   centerNameBn: 'সাদিক মানবিক হেলথ কেয়ার',
   centerNameEn: 'Sadik Humanitarian Healthcare',
-  helpline: '+880 1700-000000',
-  addressBn: 'সাদিক স্কুল ক্যাম্পাস সংলগ্ন, বাংলাদেশ',
-  addressEn: 'Adjacent to Sadik School Campus, Bangladesh',
+  helpline: '+880 1617-723455',
+  addressBn: '৫৮, সাতমসজিদ রোড, লেভেল: ৭, গ্রীন সিটি সেন্টার, ধানমন্ডি, ঢাকা, বাংলাদেশ।',
+  addressEn: '58, Satmasjid Road, Level: 7, Green City Center, Dhanmondi, Dhaka, Bangladesh.',
   hoursBn: 'শনি - বৃহস্পতি: সকাল ৮:০০ – রাত ৮:০০',
   hoursEn: 'Sat - Thu: 8:00 AM – 8:00 PM',
   adminPin: '1234',

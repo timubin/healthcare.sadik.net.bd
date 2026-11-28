@@ -22,7 +22,7 @@ import type {
 const STORAGE_KEYS = {
   TESTS: 'sadik_healthcare_tests_v1',
   BOOKINGS: 'sadik_healthcare_bookings_v1',
-  SETTINGS: 'sadik_healthcare_settings_v1',
+  SETTINGS: 'sadik_healthcare_settings_v2',
   LANG: 'sadik_healthcare_lang_v1',
 };
 
